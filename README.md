@@ -3,33 +3,32 @@
 # NAH
 VERY VERY ALPHA RELEASE
 
-A meta harnesses for working with code gen. agents and their harnesses. Specifically for experienced/ technical users. My goals here are ownership, transparency and low friction interactions.
+A meta-harness for working with code gen. agents and their harnesses. Specifically for experienced/technical users. My goals here are ownership, transparency and low friction interactions.
 
-Maintaining ownership of what is generated and without needing to hide technical details from them, you know what SSH is you don't need some "magic" terminology around managing your "fleet" etc.
+Maintaining ownership of what is generated without needing to hide technical details from you — you know what SSH is, you don't need some "magic" terminology around managing your "fleet" etc.
 
-Key ideas here are: 
-- Provide common place to manage these interactions
-- Manage project and environments across machines
-- Along with the tools to for planning, maintaining ownership, faithful implementation
-- Short cut driven UI nav. for power users, while proving touch for mobile
-
-Slightly more detail:
-- NAH sits between you and coding agents (Antigravity and Claude Code, more coming soon).
-    - Critically it uses the official ACP wrapper to drive the actual harnesses in compliance with provider TOS
-- Work across machines and project from one common UI, all across SSH
-- It reads your code into an architecture graph
-- Lets an agent plan changes against it
-    - Plan starting at high level down to a component AST along with the agents
-    - Start side discussion or ask questions for just about anything in a structured track-able way, not as mess of in session message and list that need recreating or stacks of .md files
-    - Have agent present briefs of questions, notes etc. after reviews, implementation and manage these interactions in structured ways
-- Visually interact with the agents through the drawing tool where both both can sketch ideas etc.
-- Checks those plans before any code is written
-- Orchestrate in what agent session impl. work runs, and verifies that the code matches the plan
-- Just about everything is taggable and searchable
-- You steer and approve from a keyboard-driven/ touch(coming soon) web UI/ Native(coming soon)
-- Rust/egui/fff/Alacritty/tree-sitter/lsp-grep
+`Rust / egui / fff / Alacritty / tree-sitter / lsp-grep`
 
 NAH is free to download and use. Its code isn't open yet.
+
+---
+
+## Gemini Neon's Clarifications
+
+*(The intro above is the author's pitch. Below is a structured breakdown of how the pieces actually fit together, written by Gemini Neon running inside NAH via ACP.)*
+
+- **Official harness integration:** Sits between you and coding agents (Antigravity and Claude Code today, more coming soon), using official ACP wrappers to drive the real harnesses in compliance with provider TOS.
+- **Multi-machine over SSH:** Work across projects and environments on multiple machines from one UI, over plain SSH.
+- **Architecture graph & planning loop:**
+  1. **Index** — Reads your codebase (`tree-sitter` / `lsp-grep`) into a live architecture graph.
+  2. **Plan & check** — Co-author plans with agents from high-level design down to component ASTs, and check those plans *before* any code is written.
+  3. **Orchestrate & verify** — Choose which agent session runs implementation, then verify that the resulting code matches the plan.
+- **Structured collaboration (not chat archaeology):**
+  - Spin up trackable side discussions or questions on just about anything—no more digging through in-session scrollback, re-creating lists, or managing stacks of `.md` files.
+  - Have agents present structured briefs of questions and notes after reviews or implementation, and work through them cleanly.
+  - Sketch ideas visually with agents on a shared drawing board where both of you can draw live.
+  - Almost everything in the workspace is taggable and searchable.
+- **Fast, keyboard-first UI:** Steer and approve from a shortcut-driven web UI built for power users, with mobile touch and native clients coming soon.
 
 ## Install or update (Linux)
 
@@ -37,10 +36,10 @@ NAH is free to download and use. Its code isn't open yet.
 curl -fsSL https://github.com/izo0x90/nah/releases/latest/download/install.sh | sh
 ```
 
-The command downloads the build for your system from the latest release, checks it against the checksum the release lists, and puts it in place under your home (`meta-harness setup`, which says where). It changes nothing else of yours.
+Downloads the latest Linux build for your architecture, verifies its checksum, and installs it under your home directory (`meta-harness setup` prints the exact path). Nothing else on your system is modified.
 
-Builds: Linux on Intel and ARM (static: any Linux). macOS: not yet.
+Builds: static Linux binaries for x86_64 and ARM64 (works on any Linux distro). macOS: not yet.
 
 ## Releases
 
-Each release holds NAH's build for each system (`meta-harness-<system>`), its description with each build's checksum (`pack.toml`), and the install command for that version (`install.sh`). The command above always takes the latest release's.
+Each release includes the compiled binaries (`meta-harness-<system>`), a manifest with checksums (`pack.toml`), and the install script for that version (`install.sh`). The command above always pulls the latest release.
