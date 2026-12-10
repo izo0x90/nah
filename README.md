@@ -1,6 +1,12 @@
+<br>
+<br>
+
 <p align="center">
   <img src="mark.svg" width="200" alt="NAH — Not A Harness">
 </p>
+
+<br>
+<br>
 
 ---
 
@@ -13,6 +19,14 @@
 `Rust` · `egui` · `fff` · `Alacritty` · `tree-sitter` · `lsp-grep`
 
 </div>
+
+---
+
+<p align="center">
+  <a href="https://youtu.be/UA490DARBdU"><img src="demo.png" width="85%" alt="NAH demo video"></a>
+  <br>
+  <sub><a href="https://youtu.be/UA490DARBdU">Watch the demo (8 min)</a></sub>
+</p>
 
 ---
 
