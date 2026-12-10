@@ -1,12 +1,14 @@
+<p align="center">
+  <img src="mark.svg" width="200" alt="NAH — Not A Harness">
+</p>
+
+---
+
 <div align="center">
 
-<img src="mark.svg" width="160" alt="NAH">
+### Not A Harness — *the meta-harness*
 
-# NAH — Not A Harness
-### *The Meta-Harness*
-
-**`VERY VERY ALPHA RELEASE`**<br>
-*Expect rough edges and breaking changes.*
+<sub><strong>VERY VERY ALPHA RELEASE</strong> · <em>expect rough edges and breaking changes</em></sub>
 
 `Rust` · `egui` · `fff` · `Alacritty` · `tree-sitter` · `lsp-grep`
 
@@ -18,9 +20,7 @@ A meta-harness for working with code gen. agents and their harnesses. Specifical
 
 Maintaining ownership of what is generated without needing to hide technical details from you — you know what SSH is, you don't need some "magic" terminology around managing your "fleet" etc.
 
-*NAH is free to download and use. Its code isn't open yet.*
-
----
+*NAH is free to download and use. Its code isn't open yet (soon-ish).*
 
 ## Gemini Neon's Clarifications
 
@@ -41,6 +41,7 @@ Maintaining ownership of what is generated without needing to hide technical det
   - Almost everything in the workspace is taggable and searchable.
 - **Tools, not a forced workflow:** Gives you the primitives without locking you into one rigid process. Keymaps, themes, and the UI are already customizable, with more workflow customization on the way.
 - **Fast, keyboard-first UI:** Steer and approve from a shortcut-driven web UI built for power users, with mobile touch and native clients coming soon.
+- **Actively growing:** It's still very early—expect NAH to get more feature-full as the main ideas are fully fleshed out over time, with flexibility kept front and center as it grows.
 
 ## Install or update (Linux)
 
@@ -50,7 +51,7 @@ curl -fsSL https://github.com/izo0x90/nah/releases/latest/download/install.sh | 
 
 Downloads the latest Linux build for your architecture, verifies its checksum, and installs it under your home directory (`meta-harness setup` prints the exact path). Nothing else on your system is modified.
 
-Builds: static Linux binaries for x86_64 and ARM64 (works on any Linux distro). macOS: not yet.
+Builds: static Linux binaries for x86_64 and ARM64 (works on any Linux distro). macOS: coming soon.
 
 ## Releases
 
